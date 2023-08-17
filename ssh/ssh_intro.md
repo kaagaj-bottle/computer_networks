@@ -48,7 +48,7 @@ The steps for the starting an ssh server as well as client in a single machine a
 - In this process, the computer i.e. client generates a public key and a private key. These two keys are cryptographically matched to each other. The public key is uploaded to the server and the private key is kept hidden somewhere in the client.
 - When trying to sign in to the server, the private key confirms you are who you say you are.
 - For configuring key based authentication, we need to first generate public and private keys. This can be done using the following command.<br>
-  `ssh-keygen -t ed25519 -f ~/.ssh/kaagaj-bottle -C "public and private keys for kaagaj-bottle and kaagaj-bottle"`
+  `ssh-keygen -t ed25519 -f ~/.ssh/kaagaj-bottle -C "public and private keys for kaagaj-bottle and kaagaj-bottle" `
   <br>
   **Explanation**: - ssh-keygen is the generator command - -t specifies the type of algorithm. In this case it is ed25519 - -f denotes where we want to save our file - -C denotes the comments
 - Now we need to send the public to the server. This can be done using the following command
